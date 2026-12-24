@@ -1,5 +1,5 @@
 # 💰 SmartSpend
-
+🔗 **Live app:https://smartspendexpense.streamlit.app/**
 ### Expense Tracker with Spending Prediction
 
 SmartSpend is a personal expense tracking and spending prediction application built using Python, Streamlit, SQLite, Pandas, Matplotlib, and Machine Learning.
@@ -40,18 +40,12 @@ The application allows users to record their expenses, analyze spending patterns
 ---
 
 ## 🧠 Machine Learning
+SmartSpend uses Linear Regression to predict next month's spending for each category.
 
-SmartSpend uses Linear Regression to predict future spending.
-
-Historical monthly spending for a selected category is used as the input data.
-
-The model learns the relationship between:
-
-**Month Number → Spending Amount**
-
-The trained model then estimates the spending for the next month.
-
----
+- **Input:** month number
+- **Output:** total spending in that category
+- **Training data:** previous monthly totals for that category
+- **Limitation:** with only a few months of data, predictions can be unreliable, and a straight line cannot capture seasonal spikes such as festival shopping.
 
 ## 📂 Project Structure
 
