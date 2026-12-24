@@ -59,5 +59,4 @@ SmartSpend/
 ├── test_database.py
 ├── test_prediction.py
 ├── requirements.txt
-├── expenses.db
 └── README.md
